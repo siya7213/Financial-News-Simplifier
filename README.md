@@ -6,7 +6,7 @@ Live App link : https://financial-news-simplifier-fwnkhzjwezh2tnxnz4thvn.streaml
 
 ---
 
-## Problem Statement & BFSI Use Case
+## Problem Statement & BFSI Use Case 
 
 ### Problem Statement
 Financial news is often packed with technical jargon, macro-economic acronyms, and dense filings that slow down comprehension for retail investors, students, and early-career analysts. Reading multiple articles across markets can be time-consuming and overwhelming when trying to grasp what actually changed and why it matters.
