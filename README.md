@@ -26,7 +26,7 @@ In the **Banking, Financial Services, and Insurance (BFSI)** sector, timely and 
 * **Language:** Python
 * **LLM / NLP Layer:** LLM API / text summarization & simplification pipeline *(update with your specific model/provider, e.g., Gemini / OpenAI / Hugging Face)*
 * **Data / News Input:** User-pasted articles/headlines or news feed integration *(update if fetching live feeds)*
-* **Deployment:** Streamlit Community Cloud
+* **Deployment:** Streamlit Community Cloud 
 
 ### Architecture Overview
 
