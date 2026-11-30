@@ -2,7 +2,7 @@
 
 Turn dense financial headlines, earnings updates, and market commentary into clear, jargon-free takeaways in seconds.
 
-**Live App:** [https://financial-news-simplifier-fwnkhzjwezh2tnxnz4thvn.streamlit.app/](https://financial-news-simplifier-fwnkhzjwezh2tnxnz4thvn.streamlit.app/)
+Live App link : https://financial-news-simplifier-fwnkhzjwezh2tnxnz4thvn.streamlit.app/
 
 ---
 
@@ -24,8 +24,8 @@ In the **Banking, Financial Services, and Insurance (BFSI)** sector, timely and 
 ### Tech Stack
 * **Frontend / UI:** Streamlit
 * **Language:** Python
-* **LLM / NLP Layer:** LLM API / text summarization & simplification pipeline *(update with your specific model/provider, e.g., Gemini / OpenAI / Hugging Face)*
-* **Data / News Input:** User-pasted articles/headlines or news feed integration *(update if fetching live feeds)*
+* **LLM / NLP Layer:** LLM API / text summarization & simplification pipeline (Gemini)
+* **Data / News Input:** User-pasted articles/headlines or news feed integration 
 * **Deployment:** Streamlit Community Cloud 
 
 ### Architecture Overview
