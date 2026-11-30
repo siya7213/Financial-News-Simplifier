@@ -1,0 +1,14 @@
+# theCFO - Configuration for NASSCOM AI Specialist BFSI Project
+# No API keys or passwords are required by the current application.
+
+APP_NAME=theCFO
+APP_ENV=production
+DEBUG=false
+DEFAULT_MODE=MANUAL
+
+CURRENCY=INR
+CURRENCY_SYMBOL=₹
+
+# Optional spaCy model
+# The application can fall back to regex-based extraction if unavailable.
+SPACY_MODEL=en_core_web_sm
